@@ -1,0 +1,12 @@
+# Second real dataset, main strategies only. Shows whether conclusions carry over from Fashion-MNIST.
+name: cifar10
+dataset: cifar10
+seeds: [0, 1, 2]
+strategies: [full, random, class_balanced, uncertainty, diversity, clean_balanced, adea]
+corruption: { pool_size: 6000, imbalance_ratio: 10, label_noise: 0.15, duplicate_fraction: 0.15, val_size: 1000, test_size: 5000 }
+evolution:
+  initial_size: 600
+  add_per_round: 400
+  rounds: 3
+  rollback: false
+  train: { arch: resnet18, width: 8, steps: 250, batch_size: 64, lr: 0.05, eval_every: 125 }

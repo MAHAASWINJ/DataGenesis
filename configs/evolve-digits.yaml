@@ -1,0 +1,9 @@
+# Quick demonstration on scikit-learn's bundled digits. Runs in about a minute on a laptop CPU.
+strategy: adea
+initial_size: 200
+add_per_round: 100
+rounds: 3
+rollback: true
+tolerance: 0.0
+augment: { enabled: true, max_fraction: 0.1 }
+train: { arch: resnet18, width: 8, steps: 60, batch_size: 32, lr: 0.05, eval_every: 20, flip: false, crop_pad: 1 }

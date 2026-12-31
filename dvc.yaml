@@ -1,0 +1,13 @@
+# Optional DVC pipeline. After `dvc init`: `dvc repro` reruns only what changed.
+stages:
+  import:
+    cmd: dg init-db && dg import digits
+    deps: [src/datagenesis/data]
+    outs:
+      - workspace/versions: { persist: true }
+      - workspace/assets: { persist: true }
+  benchmark:
+    cmd: dg benchmark configs/benchmark-digits.yaml
+    deps: [configs/benchmark-digits.yaml, src/datagenesis, workspace/versions]
+    outs:
+      - workspace/benchmarks: { persist: true }

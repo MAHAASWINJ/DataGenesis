@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --page: #f4f5f6; --surface: #ffffff; --line: #dfe1e4; --ink: #191919; --muted: #5f6368;
+  --c1: #257de0; --c2: #f47230; --c3: #00b894; --c4: #f2a600; --c5: #ee7fac; --c6: #008a17;
+  --good: #007a3d; --bad: #b3261e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #101112; --surface: #191919; --line: #34363a; --ink: #efefef; --muted: #a5a8ad;
+    --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05; --c5: #e24d8b; --c6: #0aac23;
+    --good: #45c777; --bad: #ff8a80;
+  }
+}
+@theme inline {
+  --color-page: var(--page); --color-surface: var(--surface); --color-line: var(--line); --color-ink: var(--ink);
+  --color-muted: var(--muted); --color-accent: var(--c1); --color-good: var(--good); --color-bad: var(--bad);
+}
+body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 system-ui, "Segoe UI", sans-serif; }
+button, select, input { font: inherit; }
+:focus-visible { outline: 2px solid var(--c1); outline-offset: 2px; }
+.pix { image-rendering: pixelated; }

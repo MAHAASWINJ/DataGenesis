@@ -1,0 +1,13 @@
+# Small benchmark on bundled real data. No download; a few minutes on a laptop CPU.
+name: digits
+dataset: digits
+seeds: [0, 1, 2]
+strategies: [full, random, class_balanced, uncertainty, diversity, clean_balanced, adea]
+ablations: [no_noise]
+corruption: { pool_size: 800, imbalance_ratio: 4, label_noise: 0.15, duplicate_fraction: 0.15 }
+evolution:
+  initial_size: 150
+  add_per_round: 75
+  rounds: 2
+  rollback: false
+  train: { arch: resnet18, width: 8, steps: 60, batch_size: 32, lr: 0.05, eval_every: 30, flip: false, crop_pad: 1 }
