@@ -5,6 +5,7 @@ DataGenesis improves a *training dataset* using feedback from the model trained 
 Its selection method, **ADEA** (Adaptive Dataset Evolution Algorithm), scores samples by uncertainty, diversity, class rarity and difficulty, and penalises redundancy and likely label errors. It adjusts the weights of these signals between rounds from measured evidence.
 
 <!-- RESULTS -->
+> **Status:** the multi-seed benchmarks are still running, so no results are claimed yet. The Benchmarks, Experiments and Limitations pages will be added when they finish.
 
 ## Quick start
 
@@ -54,7 +55,7 @@ docs/
 
 ## Documentation
 
-[Architecture](docs/ARCHITECTURE.md) · [Algorithm](docs/ALGORITHM_DESIGN.md) · [Research methodology](docs/RESEARCH_METHODOLOGY.md) · [Benchmarks](docs/BENCHMARKS.md) · [Experiments](docs/EXPERIMENTS.md) · [Data pipeline](docs/DATA_PIPELINE.md) · [API](docs/API_DOCUMENTATION.md) · [Limitations](docs/LIMITATIONS.md) · [Contributing](CONTRIBUTING.md)
+[Architecture](docs/ARCHITECTURE.md) · [Algorithm](docs/ALGORITHM_DESIGN.md) · [Research methodology](docs/RESEARCH_METHODOLOGY.md) · [Data pipeline](docs/DATA_PIPELINE.md) · [API](docs/API_DOCUMENTATION.md) · [Contributing](CONTRIBUTING.md)
 
 ## License
 
